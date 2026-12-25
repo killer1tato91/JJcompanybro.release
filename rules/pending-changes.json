@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:42:13.024Z",
+  "generatedAt": "2026-12-25T18:41:30.424Z",
   "rulesVersionChecked": "2026.09.13.2",
   "firmsChecked": [
     "TRADEIFY"
   ],
   "summary": {
     "sourcesChecked": 3,
-    "successfulSources": 2,
-    "failedSources": 1,
+    "successfulSources": 1,
+    "failedSources": 2,
     "detectedChanges": 1
   },
   "changes": [
     {
-      "id": "tradeify-select-evaluation__SELECT.consistencyPercent__2026-12-24",
+      "id": "tradeify-select-evaluation__SELECT.consistencyPercent__2026-12-25",
       "firmCode": "TRADEIFY",
       "sourceId": "tradeify-select-evaluation",
       "sourceName": "Select Evaluation Accounts",
@@ -23,7 +23,7 @@
       "newValue": null,
       "confidence": 0.98,
       "evidence": "Select consistency rule",
-      "detectedAt": "2026-12-24T18:42:09.452Z",
+      "detectedAt": "2026-12-25T18:41:30.163Z",
       "status": "EXTRACTION_FAILED"
     }
   ],
@@ -32,7 +32,7 @@
       "sourceId": "tradeify-select-evaluation",
       "sourceName": "Select Evaluation Accounts",
       "sourceUrl": "https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts",
-      "checkedAt": "2026-12-24T18:42:09.452Z",
+      "checkedAt": "2026-12-25T18:41:30.163Z",
       "success": true,
       "checks": [
         {
@@ -89,7 +89,7 @@
       "sourceId": "tradeify-growth-evaluation",
       "sourceName": "Growth Evaluation Accounts",
       "sourceUrl": "https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts",
-      "checkedAt": "2026-12-24T18:42:09.583Z",
+      "checkedAt": "2026-12-25T18:41:30.304Z",
       "success": false,
       "status": "ACCESS_BLOCKED",
       "error": "HTTP 403 en https://help.tradeify.co/en/articles/10495915-growth-evaluation-accounts",
@@ -99,18 +99,11 @@
       "sourceId": "tradeify-consistency",
       "sourceName": "Consistency Rule",
       "sourceUrl": "https://help.tradeify.co/en/articles/10468320-rules-consistency-rule",
-      "checkedAt": "2026-12-24T18:42:13.024Z",
-      "success": true,
-      "checks": [
-        {
-          "field": "SELECT.consistencyPercent",
-          "expectedValue": 40,
-          "detectedValue": 40,
-          "matches": true,
-          "confidence": 0.98,
-          "evidence": "General consistency article"
-        }
-      ]
+      "checkedAt": "2026-12-25T18:41:30.424Z",
+      "success": false,
+      "status": "ACCESS_BLOCKED",
+      "error": "HTTP 403 en https://help.tradeify.co/en/articles/10468320-rules-consistency-rule",
+      "checks": []
     }
   ]
 }
