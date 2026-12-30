@@ -1,6 +1,20 @@
 {
-    "updatedAt":  "2026-12-28T00:40:09.6643572Z",
+    "updatedAt":  "2026-12-30T04:32:35.8073078Z",
     "items":  [
+                  {
+                      "id":  "bot-1.6.128",
+                      "component":  "bot",
+                      "version":  "1.6.128",
+                      "title":  "Actualizacion del bot",
+                      "notes":  [
+                                    "Mejoras y correcciones generales"
+                                ],
+                      "titleEn":  "Bot update",
+                      "notesEn":  [
+                                      "Mejoras y correcciones generales"
+                                  ],
+                      "publishedAt":  "2026-12-30T04:32:35.8073078Z"
+                  },
                   {
                       "id":  "desktop-1.1.125",
                       "component":  "desktop",
@@ -552,20 +566,6 @@
                                       "Mejoras y correcciones generales"
                                   ],
                       "publishedAt":  "2026-11-06T02:48:13.3172028Z"
-                  },
-                  {
-                      "id":  "bot-1.6.109",
-                      "component":  "bot",
-                      "version":  "1.6.109",
-                      "title":  "Actualizacion del bot",
-                      "notes":  [
-                                    "Mejoras y correcciones generales"
-                                ],
-                      "titleEn":  "Bot update",
-                      "notesEn":  [
-                                      "Mejoras y correcciones generales"
-                                  ],
-                      "publishedAt":  "2026-11-05T20:17:47.1256793Z"
                   }
               ]
 }
