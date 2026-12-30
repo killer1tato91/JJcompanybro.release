@@ -1,7 +1,7 @@
 {
-    "version":  "1.6.128",
+    "version":  "1.6.129",
     "packagePath":  "bot/JJBotPack.zip",
-    "sha256":  "45fe7afa0342064d622e4fd794c21997ce9e5133c631ee344b0366d409dab644",
+    "sha256":  "ee753584a91e7743f6ed3d87eadb73e5a4bdaa39c0e5f1f4b32956d199921c87",
     "requiredAppVersion":  "1.1.28",
     "learningBaseVersion":  "1.6.81.20261013.234501",
     "notes":  [
@@ -9,5 +9,5 @@
                       "Mejoras y correcciones generales"
                   ]
               ],
-    "publishedAt":  "2026-12-30T04:32:25.3184294Z"
+    "publishedAt":  "2026-12-30T16:17:30.6969215Z"
 }
